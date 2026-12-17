@@ -1,0 +1,8 @@
+build/
+*.o
+*.exe
+
+# Exclude local vendor/reference PDFs
+MT9V034 - *.pdf
+MT9V034DriverRegisterWriteGuide.pdf
+MT9V034RegisterMapandGuide.pdf
